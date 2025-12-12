@@ -1,0 +1,8 @@
+from enum import Enum
+
+
+class Order(str, Enum):
+    CRONOLOGICAL = "CRONOLOGICAL"
+    CRONOLOGICAL_ALLOW_SKIPPING = "CRONOLOGICAL_ALLOW_SKIPPING"
+    NONE = "NONE"
+
